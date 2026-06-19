@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Inquiry Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🎓 University AI Inquiry Assistant</h1>
+<div class="chat-box" id="chatBox">
+<div class="bot-message">Hello! Ask me anything about admissions, tuition, enrollment, or scholarships.</div>
+</div>
+<div class="suggestions">
+<button onclick="quickQuestion('Admission Requirements')">Admission Requirements</button>
+<button onclick="quickQuestion('Enrollment Process')">Enrollment Process</button>
+<button onclick="quickQuestion('BSIT Tuition Fee')">BSIT Tuition Fee</button>
+<button onclick="quickQuestion('Scholarship')">Scholarship</button>
+</div>
+<div class="input-area">
+<input type="text" id="userInput" placeholder="Ask your question...">
+<button onclick="sendMessage()">Send</button>
+</div>
+</div>
+<div class="admin-panel">
+<h2>Admin Knowledge Base</h2>
+<input type="text" id="newQuestion" placeholder="Question">
+<textarea id="newAnswer" placeholder="Answer"></textarea>
+<button onclick="addKnowledge()">Add Knowledge</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
